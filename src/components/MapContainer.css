@@ -1,0 +1,42 @@
+.map-wrapper {
+  margin-left: 280px;
+  height: 100vh;
+  width: calc(100vw - 280px);
+}
+
+.map-container {
+  height: 100%;
+  width: 100%;
+  background-color: #000;
+}
+
+.leaflet-container {
+  background-color: #000 !important;
+}
+
+.leaflet-tile {
+  filter: grayscale(100%) invert(1) contrast(1.2) brightness(0.8);
+}
+
+.leaflet-control-zoom {
+  border: 1px solid #fff !important;
+}
+
+.leaflet-control-zoom a {
+  background-color: #000 !important;
+  color: #fff !important;
+  border-color: #fff !important;
+}
+
+.leaflet-control-zoom a:hover {
+  background-color: #333 !important;
+}
+
+.leaflet-control-attribution {
+  background-color: rgba(0, 0, 0, 0.8) !important;
+  color: #fff !important;
+}
+
+.leaflet-control-attribution a {
+  color: #ccc !important;
+}
